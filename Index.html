@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link href="style.css" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/jquery/latest/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" />
+</head>
+<body>
+    <h1>My First Web Form</h1>
+    <form method="post" action="https://jkorpela.fi/cgi-bin/echo.cgi" target="_self">
+        <fieldset>
+            <legend>Name Information</legend>
+            <label for="Name">First Name:</label>
+            <input type="input" required id="firstname" placeholder="Type your first name">
+            <label for="Name">Last Name:</label>
+            <input type="input" required id="lastname" placeholder="Type your last name">
+            <label for="Birthday">Date of Birth:</label>
+            <input type="date" name="Date-Today" id="Date-Today">
+        </fieldset>
+        <fieldset>
+            <legend>Contacts</legend>
+            <label for="Telephone">Phone Number:</label>
+            <input type="tel" required id="Phone" placeholder="(###)###-####">
+            <label for="Email">Email:</label>
+            <input type="email" required id="Electronic-Mail" placeholder="Type Email Here">
+        </fieldset>
+        <fieldset>
+            <legend>Submission</legend>
+            <label for="Date">Date of Submission:</label>
+            <input type="date" name="Date-Today" id="Date-Today">
+            <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY_HERE"></div><br>
+            <button type="submit">Submit</button>
+            <script src="https://www.google.com/recaptcha/api.js?render=explicit" async defer></script>
+            <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div>
+        </fieldset>
+        </form>
+</body>
+</html>
